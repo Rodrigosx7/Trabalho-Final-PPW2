@@ -8,6 +8,15 @@ Aplicação frontend em **Angular 21** (standalone components + signals) com a b
 
 Não há login nem autenticação. O foco é o **cadastro de produtos** e a **realização de vendas**.
 
+> [!WARNING]
+> **Professor, encontrei um bug no backend:** depois da primeira venda cadastrada, `GET /api/vendas` retorna **erro 500** (`LazyInitializationException`). Com isso, o **Histórico de Vendas** não carrega. O problema não está no frontend.
+>
+> **Correção (uma linha, sem alterar o código Java):** adicionar no `.env` do backend:
+> ```properties
+> spring.jpa.open-in-view=true
+> ```
+> Detalhes em [Observação: erro 500 no histórico de vendas](#observação-erro-500-no-histórico-de-vendas-backend).
+
 ## Funcionalidades
 
 **Produtos** (`/produtos`)
