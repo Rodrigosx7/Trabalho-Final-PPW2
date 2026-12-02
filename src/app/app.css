@@ -1,0 +1,15 @@
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-right: 1.5rem;
+  color: var(--p-primary-color);
+}
+
+.conteudo {
+  max-width: 1200px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}

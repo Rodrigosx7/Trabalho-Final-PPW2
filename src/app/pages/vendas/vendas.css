@@ -1,0 +1,84 @@
+.titulo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.4rem;
+}
+
+.adicionar {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.campo label {
+  font-weight: 500;
+}
+
+.campo.produto {
+  flex: 1 1 20rem;
+}
+
+.campo.quantidade {
+  width: 10rem;
+}
+
+.invisivel {
+  visibility: hidden;
+}
+
+.opcao {
+  display: flex;
+  flex-direction: column;
+}
+
+.opcao small,
+.dica {
+  color: var(--p-text-muted-color);
+}
+
+.dica {
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.direita {
+  text-align: right;
+}
+
+.centro {
+  text-align: center;
+}
+
+.vazio {
+  color: var(--p-text-muted-color);
+  padding: 2rem 0;
+}
+
+.total {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--p-primary-color);
+}
+
+.rodape {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.resumo {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
