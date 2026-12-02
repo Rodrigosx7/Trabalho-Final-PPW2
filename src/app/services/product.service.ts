@@ -4,7 +4,7 @@ import { Observable } from 'rxjs';
 import { Produto } from '../models/produto';
 
 @Injectable({ providedIn: 'root' })
-export class ProdutoService {
+export class ProductService {
   private readonly http = inject(HttpClient);
   private readonly url = '/api/produtos';
 

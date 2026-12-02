@@ -2,7 +2,7 @@
 
 Trabalho final da disciplina **Programação Web 2**
 Professor: **Danilo Souza Almeida**
-Aluno: _(seu nome)_
+Aluno: **Rodrigo Justo da Silva**
 
 Aplicação frontend em **Angular 21** (standalone components + signals) com a biblioteca de componentes **PrimeNG 21** (tema Aura + PrimeIcons), que consome a API REST do backend `vendas-web2if-backend` (Spring Boot).
 
@@ -35,7 +35,7 @@ src/app/
 │   └── venda.ts            # Venda, ItemVenda, ItemCarrinho
 ├── services/               # comunicação HTTP (HttpClient)
 │   ├── categoria.service.ts   # CategoriaService
-│   ├── produto.service.ts     # ProdutoService
+│   ├── product.service.ts     # ProductService
 │   ├── venda.service.ts       # VendaService
 │   └── erro-api.ts            # converte erros da API em mensagens legíveis
 ├── pages/

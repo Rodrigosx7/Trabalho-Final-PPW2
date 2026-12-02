@@ -18,7 +18,7 @@ import { Categoria } from '../../models/categoria';
 import { Produto } from '../../models/produto';
 import { CategoriaService } from '../../services/categoria.service';
 import { mensagemDeErro } from '../../services/erro-api';
-import { ProdutoService } from '../../services/produto.service';
+import { ProductService } from '../../services/product.service';
 
 @Component({
   selector: 'app-produtos',
@@ -42,7 +42,7 @@ import { ProdutoService } from '../../services/produto.service';
   styleUrl: './produtos.css',
 })
 export class Produtos implements OnInit {
-  private readonly produtoService = inject(ProdutoService);
+  private readonly produtoService = inject(ProductService);
   private readonly categoriaService = inject(CategoriaService);
   private readonly messageService = inject(MessageService);
   private readonly confirmationService = inject(ConfirmationService);

@@ -13,7 +13,7 @@ import { TooltipModule } from 'primeng/tooltip';
 import { Produto } from '../../models/produto';
 import { ItemCarrinho, Venda } from '../../models/venda';
 import { mensagemDeErro } from '../../services/erro-api';
-import { ProdutoService } from '../../services/produto.service';
+import { ProductService } from '../../services/product.service';
 import { VendaService } from '../../services/venda.service';
 
 @Component({
@@ -35,7 +35,7 @@ import { VendaService } from '../../services/venda.service';
   styleUrl: './vendas.css',
 })
 export class Vendas implements OnInit {
-  private readonly produtoService = inject(ProdutoService);
+  private readonly produtoService = inject(ProductService);
   private readonly vendaService = inject(VendaService);
   private readonly messageService = inject(MessageService);
 
